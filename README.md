@@ -1,11 +1,11 @@
 # E-commerce Sales Analysis – SQL  
 
 ## 📌 Project Overview  
-This project explores an **E-commerce dataset** using SQL queries to extract insights on sales, customers, products, and revenue trends. The focus was on writing optimized queries for reporting and analytics.  
+This project explores an **E-commerce dataset** using SQL queries to extract insights on sales, customers, products and revenue trends. The focus was on writing optimized queries for reporting and analytics.  
 
 ## 🛠️ Tools & Technologies  
-- SQL (MySQL / PostgreSQL)  
-- Dataset: customers, orders, and order_items tables  
+- SQL (MySQL)  
+- Dataset: customers, orders and order_items tables  
 
 ## 📊 Features  
 - Counted total orders from specific countries (e.g., Kuwait).  
